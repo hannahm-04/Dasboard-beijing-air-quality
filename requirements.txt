@@ -1,0 +1,7 @@
+### `requirements.txt`
+```text
+pandas
+numpy
+matplotlib
+seaborn
+streamlit
